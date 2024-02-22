@@ -14,7 +14,9 @@ Support for Blender 3.3 +.
 ### Links
 
 LITE version - Gumroad: https://oliviercrespo.gumroad.com/l/copynodeskeyframesLITE
+
 Full version - Gumroad: Soon!
+
 Full version - BlenderMarket: Soon!
 
 Video - 
