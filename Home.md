@@ -17,19 +17,21 @@ Why I created CNK?
 
 When you need to duplicate a node with its keyframes, it's ok to follow the "regular" way (I do not understand why it is not yet implemented). Duplicate the node, copy keyframes from original nodes, and paste them into the new one. But what when you need, let's say, to duplicate 10 nodes at the same time? You duplicate them, and one by one you must go through the "regular steps". What a waste of time... 
 
-How to use it?
+## Documentation
 
-Just select one or more nodes with keyframes, and press OSkey + D (I work on Mac). If you use Windows or Linux, just go to Blender - Preferences - Keymap, Node Editor - Node Editor (Global), and change Copy Nodes Keyframes shortcut as you will.
-In the Sidebar you will find a button with the same functionality. Thats all!
+### Guides and Info
 
-[How to install this addon](https://github.com/OlyDJ/CopyNodesKeyframes/wiki/How-to-install-this-addon)
+- [How to install this add-on](https://github.com/OlyDJ/CopyNodesKeyframes/wiki/How-to-install-this-addon)
+- [How to use this add-on](https://github.com/OlyDJ/CopyNodesKeyframes/wiki/How-to-use-this-addon)
 
-- Download the zip file.
-- Open Blender and go to Edit - Preferences
-- Go to Add-ons Tab.
-- Press Install button, and search for the downloaded zip file.
-- Select it and press Install
-- Just click the box to enable it and you are ready to go.
+### Changelog
+
+- [Changelog](https://github.com/OlyDJ/CopyNodesKeyframes/wiki/Changelog)
+
+### Troubleshooting
+
+- [Most asked question](https://github.com/OlyDJ/CopyNodesKeyframes/wiki/Most-asked-questions)
+
 
 Hope you enjoy it!!!
 
