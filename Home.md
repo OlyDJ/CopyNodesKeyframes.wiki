@@ -22,7 +22,7 @@ How to use it?
 Just select one or more nodes with keyframes, and press OSkey + D (I work on Mac). If you use Windows or Linux, just go to Blender - Preferences - Keymap, Node Editor - Node Editor (Global), and change Copy Nodes Keyframes shortcut as you will.
 In the Sidebar you will find a button with the same functionality. Thats all!
 
-How to install this addon:
+[How to install this addon](https://github.com/OlyDJ/CopyNodesKeyframes/wiki/How-to-install-this-addon)
 
 - Download the zip file.
 - Open Blender and go to Edit - Preferences
