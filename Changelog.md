@@ -12,4 +12,9 @@ CNK 1.0.2
 - Fix: Sometimes node tree is not detected.
 
 - Removed "Translate" option. No needed at all.
-- Added info along the process to detect bugs kickly.
+- Added info along the process to detect bugs faster.
+
+CNK 1.0.3:
+
+- All bugs fixed: RGB and XYZ attributes now are working.
+
