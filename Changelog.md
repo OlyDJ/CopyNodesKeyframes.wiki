@@ -18,3 +18,6 @@ CNK 1.0.3:
 
 - All bugs fixed: RGB and XYZ attributes now are working.
 
+CNK 1.1.0:
+
+- Fixed ColorRamp bug: Only first and last elements are created. (Thanks to Selah Kwon, who informed me about the bug)
