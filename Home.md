@@ -2,7 +2,7 @@
 
 Duplicate any node with keyframes. Are you tired of copying any node, and have to manually copy and paste the keyframes? You will save a lot of time with Copy Nodes Keyframes. 
 
-Support for Blender 3.3 +.
+Support from Blender 3.3 to 4.2. 
 
 ### Features
 
