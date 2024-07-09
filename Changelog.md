@@ -21,3 +21,8 @@ CNK 1.0.3:
 CNK 1.1.0:
 
 - Fixed ColorRamp bug: Only first and last elements are created. (Thanks to Selah Kwon, who informed me about the bug)
+
+CNK 1.2.0
+
+- Added Blender 4.2 compatibility.
+- Fully compatible with new Extensions feature.
