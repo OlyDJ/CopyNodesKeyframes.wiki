@@ -26,3 +26,9 @@ CNK 1.2.0
 
 - Added Blender 4.2 compatibility.
 - Fully compatible with new Extensions feature.
+
+
+CNK 1.2.1
+
+- Fixed extension name.
+
