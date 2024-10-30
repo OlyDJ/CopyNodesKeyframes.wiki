@@ -1,14 +1,16 @@
 ## COPY NODES KEYFRAMES - Blender Addon
 
-Duplicate any node with keyframes. Are you tired of copying any node, and have to manually copy and paste the keyframes? You will save a lot of time with Copy Nodes Keyframes. 
+Duplicate any node with keyframes, Drivers and Links. Are you tired of copying any node, and have to manually copy and paste the keyframes? With Drivers you must modify the variable path manually for each Driver. Insane! You will save a lot of time with Copy Nodes Keyframes. 
 
 Support from Blender 3.3 to 4.2. 
 
 ### Features
 
-- Duplicate any node with keyframes.
+- Duplicate any node with keyframes, drivers and links.
 - Duplicate selected nodes (all at once). 
 - Duplicate any group with keyframes.
+- Duplicate groups that have nodes with drivers and get rid of modify anything.
+- 2 shortcuts. CTRL+D for normal behavior, and CTRL+G to duplicate linked.
 
 ### Links
 
