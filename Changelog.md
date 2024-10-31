@@ -49,3 +49,13 @@ CNK 1.3.0
 - Fixed bug introduced in CNK v1.2.2 where duplicating groups does not work.
 - Fixed bug with RGB Curves, not creating points in the curve and not reseting the view.
 - Totally re write from scratch. Code is more clean and efficient.
+
+
+CNK 1.3.1
+
+- Added RGB compatibility while duplicating drivers (Vectors not yet).
+- Fixed groups that have nodes with drivers. Now, if the driver controller is not the parent group, it does not change it. Otherwise, it will make unique that node tree, and it will change it to the new group.
+- Added more information to reports (now you can see what nodes had been duplicated, and what has been duplicated from each.
+- Added "Copy linked nodes" missing button to CNK panel.
+- Added icons to buttons.
+- Re write some parts of the code.
