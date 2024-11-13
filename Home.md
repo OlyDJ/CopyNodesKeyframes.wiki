@@ -16,13 +16,13 @@ Support from Blender 3.3 to 4.3.
 
 ### Links
 
-LITE version - Gumroad: https://oliviercrespo.gumroad.com/l/copynodeskeyframesLITE
+**LITE version - Gumroad**: https://oliviercrespo.gumroad.com/l/copynodeskeyframesLITE
 
-Full version - Gumroad: https://oliviercrespo.gumroad.com/l/copynodeskeyframes
+**Full version - Gumroad**: https://oliviercrespo.gumroad.com/l/copynodeskeyframes
 
-Full version - BlenderMarket: https://blendermarket.com/products/copynodeskeyframes
+**Full version - BlenderMarket**: https://blendermarket.com/products/copynodeskeyframes
 
-Video - 
+**Videotutorial**: https://youtu.be/Q5mNYwZbCsc?si=s3BlLR6Bpezf0ySw
 
 ### Why I created CNK?
 
