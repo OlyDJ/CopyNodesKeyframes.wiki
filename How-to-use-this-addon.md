@@ -2,10 +2,19 @@
 
 - Press CTRL+D / OSKey+D to duplicate them, and preserve animation data.
 
-- Or press CTRL+G / OSKey+G to duplicate them linked.
+- Press CTRL+G / OSKey+G to duplicate them linked.
 
-For group nodes that contains nodes with drivers, once duplicated the data path variable will be modified to match the new group node.
+- Press CTRL+F / OSKey+F to copy nodes.
 
-In the Sidebar you will find a button with the same functionality. And another button to visit Documentation wiki.
+- Press CTRL+Alt+F / OSKey+Alt+F to paste them.
+
+For group nodes that contains nodes with drivers, once duplicated the data path variable will be modified to match the new group node, if it was also duplicated.
+
+In Sidebar you will find buttons with same functionalities, options, shortcuts (you can change them directly from here) and CNK related links (Documentation).
 
 Thats all!
+
+
+Just select one or more nodes with keyframes, and press OSkey + D (Ctrl in Windows) to duplicate them. OSkey + Alt + G to duplicate them linked. OSkey + F to copy selected nodes, and OSkey + Alt + F to paste them (Limitation: can not paste into same node tree, or any node tree inside of it). 
+
+In Sidebar you will find buttons with same functionalities, options, shortcuts (you can change them directly from here) and CNK related links (Documentation). Thats all!
