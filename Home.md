@@ -13,6 +13,12 @@ Support from Blender 3.3 to 4.3.
 - Duplicate selected nodes (all at once). 
 - Duplicate groups that have nodes with drivers and get rid of modify anything.
 - 2 shortcuts. CTRL+D for normal behavior, and CTRL+G to duplicate linked.
+- 2 shortcuts to copy/paste. CTRL+F to copy, and CTRL+ALT+F to paste.
+- Copy/Paste nodes in any node tree (except for same tree, or any other inside of it).
+- Option to replace last link.
+- Option to get detailed info about each selected node.
+- Option to change shortcut keys directly from panel.
+
 
 ### Links
 
@@ -23,6 +29,7 @@ Support from Blender 3.3 to 4.3.
 **Full version - BlenderMarket**: https://blendermarket.com/products/copynodeskeyframes
 
 **Videotutorial**: https://youtu.be/Q5mNYwZbCsc?si=s3BlLR6Bpezf0ySw
+
 
 ### Why I created CNK?
 
