@@ -84,7 +84,7 @@ CNK 1.3.3
 CNK 1.4.0
 
 - Added new method to manage animation data. It is now the default method for CNK. This new method (all tests until now) solves all limitations and bugs than previous versions. 
-- Added Copy/Paste options (only for new method). Now you can paste them into any node tree (instead of just duplicating in the same one). It has only one limitation, you can paste them in the same node tree, or any node tree inside of it.
+- Added Copy/Paste options (only for new method). Now you can paste them into any node tree (instead of just duplicating in the same one). It has only one limitation, you can not paste them in the same node tree, or any node tree inside of it.
 - Added Shortcuts for both Copy and Paste options. (In Windows Ctrl) OSKey+F to copy nodes, OSKey+Alt+F to paste them.
 
 For old method:
