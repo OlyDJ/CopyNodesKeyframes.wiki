@@ -14,7 +14,3 @@ In Sidebar you will find buttons with same functionalities, options, shortcuts (
 
 Thats all!
 
-
-Just select one or more nodes with keyframes, and press OSkey + D (Ctrl in Windows) to duplicate them. OSkey + Alt + G to duplicate them linked. OSkey + F to copy selected nodes, and OSkey + Alt + F to paste them (Limitation: can not paste into same node tree, or any node tree inside of it). 
-
-In Sidebar you will find buttons with same functionalities, options, shortcuts (you can change them directly from here) and CNK related links (Documentation). Thats all!
