@@ -1,4 +1,4 @@
-# v1.6.2
+# CNK 1.6.2
 
 - Fixed: New Method error error selecting proper curve with some types of nodes.
 
