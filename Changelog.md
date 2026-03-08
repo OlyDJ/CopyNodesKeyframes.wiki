@@ -1,23 +1,23 @@
-CNK 1.6.1
+# CNK 1.6.1
 
 - Fixed: New Method error in some situations.
 
 ----------
 
-CNK 1.6.0
+# CNK 1.6.0
 
 - Added Blender 5+ compatibility.
 
 ----------
 
-CNK 1.5.1
+# CNK 1.5.1
 
 - Added Blender 4.5+ compatibility.
 - Fixed bug CNK fails if "Group Input" or "Group Output" nodes are selected.
 
 ----------
 
-CNK 1.5.0
+# CNK 1.5.0
 
 - Fixed bug where CNK does not find the Node Tree (in Blender 4.4)
 - Fixed nodes location not at cursor location if there are Frames selected (in Blender 4.4)
@@ -25,19 +25,19 @@ CNK 1.5.0
 
 ----------
 
-CNK 1.0.0
+# CNK 1.0.0
 
 - Initial release.
 
 ----------
 
-CNK 1.0.1
+# CNK 1.0.1
 
 - Minor fix: Changed supported Blender version to 3.3.
 
 ----------
 
-CNK 1.0.2
+# CNK 1.0.2
 
 - Fix: Nothing happens if node is inside a group.
 - Fix: Sometimes node tree is not detected.
@@ -47,38 +47,38 @@ CNK 1.0.2
 
 ----------
 
-CNK 1.0.3:
+# CNK 1.0.3:
 
 - All bugs fixed: RGB and XYZ attributes now are working.
 
 ----------
 
-CNK 1.1.0:
+# CNK 1.1.0:
 
 - Fixed ColorRamp bug: Only first and last elements are created. (Thanks to Selah Kwon, who informed me about the bug)
 
 ----------
 
-CNK 1.2.0
+# CNK 1.2.0
 
 - Added Blender 4.2 compatibility.
 - Fully compatible with new Extensions feature.
 
 ----------
 
-CNK 1.2.1
+# CNK 1.2.1
 
 - Fixed extension name.
 
 ----------
 
-CNK 1.2.2
+# CNK 1.2.2
 
 - Fixed nodes inputs values not being copied. (Thanks to Saul to point that out).
 
 ----------
 
-CNK 1.3.0
+# CNK 1.3.0
 
 - Added support to duplicate Drivers. Drivers on Vector properties (RGB, XYZ, etc.) are partially supported.
 - Added support to preserve links between selected nodes.
@@ -92,7 +92,7 @@ CNK 1.3.0
 
 ----------
 
-CNK 1.3.1
+# CNK 1.3.1
 
 - Added RGB compatibility while duplicating drivers (Vectors not yet).
 - Fixed groups that have nodes with drivers. Now, if the driver controller is not the parent group, it does not change it. Otherwise, it will make unique that node tree, and it will change it to the new group.
@@ -103,7 +103,7 @@ CNK 1.3.1
 
 ----------
 
-CNK 1.3.2
+# CNK 1.3.2
 
 - All drivers fully supported.
 - Drivers source code from scratch. Now CNK will copy drivers recursively (If it is a node group, drivers inside it will be fixed properly). Currently it fixes 3 levels. 
@@ -118,14 +118,14 @@ CNK 1.3.2
 
 ----------
 
-CNK 1.3.3
+# CNK 1.3.3
 
 - Fixed bug where if shortcut is changed, and then user changes it again to default, it does not update it.
 - Added link to CNK video on Youtube.
 
 ----------
 
-CNK 1.4.0
+# CNK 1.4.0
 
 - Added new method to manage animation data. It is now the default method for CNK. This new method (all tests until now) solves all limitations and bugs than previous versions. 
 - Added Copy/Paste options (only for new method). Now you can paste them into any node tree (instead of just duplicating in the same one). It has only one limitation, you can not paste them in the same node tree, or any node tree inside of it.
