@@ -1,3 +1,15 @@
+CNK 1.6.1
+
+- Fixed: New Method error in some situations.
+
+----------
+
+CNK 1.6.0
+
+- Added Blender 5+ compatibility.
+
+----------
+
 CNK 1.5.1
 
 - Added Blender 4.5+ compatibility.
@@ -5,7 +17,7 @@ CNK 1.5.1
 
 ----------
 
-v1.5.0
+CNK 1.5.0
 
 - Fixed bug where CNK does not find the Node Tree (in Blender 4.4)
 - Fixed nodes location not at cursor location if there are Frames selected (in Blender 4.4)
