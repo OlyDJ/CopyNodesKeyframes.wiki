@@ -1,6 +1,7 @@
 # CNK 1.6.1
 
 - Fixed: New Method error in some situations.
+- New Method has been recoded from scratch. 
 
 # CNK 1.6.0
 
