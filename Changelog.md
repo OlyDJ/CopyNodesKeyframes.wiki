@@ -2,29 +2,20 @@
 
 - Fixed: New Method error in some situations.
 
-----------
-
 # CNK 1.6.0
 
 - Added Blender 5+ compatibility.
-
-----------
 
 # CNK 1.5.1
 
 - Added Blender 4.5+ compatibility.
 - Fixed bug CNK fails if "Group Input" or "Group Output" nodes are selected.
 
-----------
-
 # CNK 1.5.0
 
 - Fixed bug where CNK does not find the Node Tree (in Blender 4.4)
 - Fixed nodes location not at cursor location if there are Frames selected (in Blender 4.4)
 - Fixed bug where non selected nodes that are inside a frame that contains any selected node remains outside of that frame.
-
-----------
-
 
 # CNK 1.4.0
 
@@ -40,14 +31,10 @@ For old method:
 Note:
 If things go as I think with new method, I will remove old method from CNK.
 
-----------
-
 # CNK 1.3.3
 
 - Fixed bug where if shortcut is changed, and then user changes it again to default, it does not update it.
 - Added link to CNK video on Youtube.
-
-----------
 
 # CNK 1.3.2
 
@@ -62,8 +49,6 @@ If things go as I think with new method, I will remove old method from CNK.
 - Operators properly defined in order to follow Blender Extensions guidelines.
 - CNK Panel enhanced.
 
-----------
-
 # CNK 1.3.1
 
 - Added RGB compatibility while duplicating drivers (Vectors not yet).
@@ -72,8 +57,6 @@ If things go as I think with new method, I will remove old method from CNK.
 - Added "Copy linked nodes" missing button to CNK panel.
 - Added icons to buttons.
 - Re write some parts of the code.
-
-----------
 
 # CNK 1.3.0
 
@@ -87,38 +70,26 @@ If things go as I think with new method, I will remove old method from CNK.
 - Fixed bug with RGB Curves, not creating points in the curve and not reseting the view.
 - Totally re write from scratch. Code is more clean and efficient.
 
-----------
-
 # CNK 1.2.2
 
 - Fixed nodes inputs values not being copied. (Thanks to Saul to point that out).
 
-----------
-
 # CNK 1.2.1
 
 - Fixed extension name.
-
-----------
 
 # CNK 1.2.0
 
 - Added Blender 4.2 compatibility.
 - Fully compatible with new Extensions feature.
 
-----------
-
 # CNK 1.1.0:
 
 - Fixed ColorRamp bug: Only first and last elements are created. (Thanks to Selah Kwon, who informed me about the bug)
 
-----------
-
 # CNK 1.0.3:
 
 - All bugs fixed: RGB and XYZ attributes now are working.
-
-----------
 
 # CNK 1.0.2
 
@@ -128,13 +99,9 @@ If things go as I think with new method, I will remove old method from CNK.
 - Removed "Translate" option. No needed at all.
 - Added info along the process to detect bugs faster.
 
-----------
-
 # CNK 1.0.1
 
 - Minor fix: Changed supported Blender version to 3.3.
-
-----------
 
 # CNK 1.0.0
 
