@@ -83,11 +83,11 @@ If things go as I think with new method, I will remove old method from CNK.
 - Added Blender 4.2 compatibility.
 - Fully compatible with new Extensions feature.
 
-# CNK 1.1.0:
+# CNK 1.1.0
 
 - Fixed ColorRamp bug: Only first and last elements are created. (Thanks to Selah Kwon, who informed me about the bug)
 
-# CNK 1.0.3:
+# CNK 1.0.3
 
 - All bugs fixed: RGB and XYZ attributes now are working.
 
