@@ -1,3 +1,11 @@
+# CNK 1.6.3
+
+- Fixed: New Method error while pasting nodes inside another node tree.
+- Fixed: New Method not pasting groups.
+- Fixed: New Method error when Separate or Combine Bundle nodes are selected (Future release will support them).
+- Added: "Move nodes to cursor" option. Move duplicated nodes to cursor location, and remove them from their parents if needed. 
+- A lot of code improvements.
+
 # CNK 1.6.2
 
 - Fixed: New Method error error selecting proper curve with some types of nodes.
