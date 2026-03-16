@@ -4,7 +4,7 @@
 
 Duplicate or Copy/Paste any node with keyframes, Drivers and Links (drivers inside groups will be automatically fixed if needed). Are you tired of copying any node, and have to manually copy and paste the keyframes? With Drivers you must modify the variable path manually for each Driver. Insane! You will save a lot of time with Copy Nodes Keyframes. 
 
-Support from Blender 3.3 to 4.3.
+Support from Blender 3.3 +.
 
 ### Features
 
