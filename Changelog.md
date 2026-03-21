@@ -1,3 +1,7 @@
+# CNK 1.6.4
+
+- Fixed: New Method error while duplicating or copying group nodes with drivers, but keyframes.
+
 # CNK 1.6.3
 
 - Fixed: New Method error while pasting nodes inside another node tree.
